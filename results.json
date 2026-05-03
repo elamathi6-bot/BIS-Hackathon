@@ -1,0 +1,112 @@
+[
+  {
+    "id": "PUB-01",
+    "retrieved_standards": [
+      "IS 8112:1991+ b) Final setting time in minutes \u2013 not more than 600.",
+      "IS 269:1989 Specification for ordinary portland cement, 33 grade (fourth",
+      "IS 269: 1989* except that compressive strength of mortar",
+      "IS 8112 : 1989 43 GRADE ORDINARY PORTLAND CEMENT",
+      "IS 8112:1989 Specification for 43 Grade ordinary portland"
+    ],
+    "latency_seconds": 0.027
+  },
+  {
+    "id": "PUB-02",
+    "retrieved_standards": [
+      "IS 383:1970 Specification for coarse and fine aggregates from natural sources",
+      "IS 383 : 1970 COARSE AND FINE AGGREGATES FROM NATURAL",
+      "IS 9142:1979 Specification for artificial lightweight aggregates for concrete",
+      "IS 2686:1977* .",
+      "IS 2686 :1977 Specification for cinder as fine aggregates"
+    ],
+    "latency_seconds": 0.015
+  },
+  {
+    "id": "PUB-03",
+    "retrieved_standards": [
+      "IS 458 : 2003 Specification for precast concrete pipes (with",
+      "IS 1784 : 2001 Specification for Prestressed concrete pipes",
+      "IS 7322 : 1985 Specification for specials for steel cylinder",
+      "IS 458 : 2003 PRECAST CONCRETE PIPES (WITH AND",
+      "IS 784 : 2001 PRESTRESSED CONCRETE PIPES"
+    ],
+    "latency_seconds": 0.018
+  },
+  {
+    "id": "PUB-04",
+    "retrieved_standards": [
+      "IS 2185 (PART 1) : 1979 CONCRETE MASONRY UNITS",
+      "IS 12440 : 1988 PRECAST CONCRETE STONE MASONRY BLOCKS",
+      "IS 2185 (PART 2) : 1983 CONCRETE MASONRY UNITS",
+      "IS 3620 : 1979 LATERITE STONE BLOCK FOR MASONRY",
+      "IS 1127 : 1970 DIMENSIONS AND WORKMANSHIP OF NATURAL"
+    ],
+    "latency_seconds": 0.016
+  },
+  {
+    "id": "PUB-05",
+    "retrieved_standards": [
+      "IS 13008:1990 Specification for shallow corrugated asbestos",
+      "IS 459 : 1992 CORRUGATED AND SEMI-CORRUGATED ASBESTOS",
+      "IS 13008 : 1990 SHALLOW CORRUGATED ASBESTOS",
+      "IS 14871 : 2000 PRODUCTS IN FIBRE REINFORCED",
+      "IS 459:1992 Specification for corrugated and semi-corrugated"
+    ],
+    "latency_seconds": 0.016
+  },
+  {
+    "id": "PUB-06",
+    "retrieved_standards": [
+      "IS",
+      "IS 269: 1989* except that compressive strength of mortar",
+      "IS 8112:1991+ b) Final setting time in minutes \u2013 not more than 600.",
+      "IS 8112 : 1989 43 GRADE ORDINARY PORTLAND CEMENT",
+      "IS 269:1989 Specification for ordinary portland cement, 33 grade (fourth"
+    ],
+    "latency_seconds": 0.016
+  },
+  {
+    "id": "PUB-07",
+    "retrieved_standards": [
+      "IS 1489 (PART 2) :1991 PORTLAND POZZOLANA CEMENT",
+      "IS 1489(Part 2):1991 Specification for Portland pozzolana",
+      "IS 269:1989\u2021",
+      "IS 269:1989\u2020.",
+      "IS 8112:1991+ b) Final setting time in minutes \u2013 not more than 600."
+    ],
+    "latency_seconds": 0.017
+  },
+  {
+    "id": "PUB-08",
+    "retrieved_standards": [
+      "IS 3466 : 1988 MASONRY CEMENT",
+      "IS 2185 (PART 1) : 1979 CONCRETE MASONRY UNITS",
+      "IS 2185 (PART 2) : 1983 CONCRETE MASONRY UNITS",
+      "IS 9142:1979 Specification for artificial lightweight aggregates for concrete",
+      "IS 2185 (Part 3) 1984 Specification for concrete masonry"
+    ],
+    "latency_seconds": 0.019
+  },
+  {
+    "id": "PUB-09",
+    "retrieved_standards": [
+      "IS 6909 : 1990 SUPERSULPHATED CEMENT",
+      "IS 5913: 2003 Methods of tests for absestos cement products (second revision).",
+      "IS 5913:1989 Methods of tests for asebstos cement products (first revision).",
+      "IS 269: 1989* except that compressive strength of mortar",
+      "IS 2645 : 2003 Specification of integral cement water proofing"
+    ],
+    "latency_seconds": 0.023
+  },
+  {
+    "id": "PUB-10",
+    "retrieved_standards": [
+      "IS 8042 : 1989 WHITE PORTLAND CEMENT",
+      "IS 269: 1989* except that compressive strength of mortar",
+      "IS 8112 : 1989 43 GRADE ORDINARY PORTLAND CEMENT",
+      "IS 8112:1991+ b) Final setting time in minutes \u2013 not more than 600.",
+      "IS 269:1989 Specification for ordinary portland cement, 33 grade (fourth"
+    ],
+    "latency_seconds": 0.021
+  }
+]
